@@ -1,0 +1,6 @@
+name = "faariz-keepalive"
+main = "worker.js"            # <- src/ வேண்டாம்; root file
+compatibility_date = "2025-08-28"
+
+[triggers]
+crons = ["*/10 * * * *"]      # 10 நிமிடங்களுக்கு ஒருமுறை
